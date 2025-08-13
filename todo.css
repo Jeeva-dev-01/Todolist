@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+
+body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    background: #3F5EFB;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%) !important;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+.icon {
+    height: 30px;
+    width: 30px;
+    margin-top: 2px;
+    position: relative;
+    top: 2px;
+
+}
+
+h2 {
+    padding-bottom: 20px;
+}
+
+
+.boxstyle {
+    background-color: aliceblue;
+    border-radius: 50px;
+    width: 267px;
+}
+
+#inpbox {
+    height: 30px;
+    border: none;
+    /* outline: none; */
+    padding: 10px;
+    border-radius: 50px;
+}
+
+button {
+    height: 30px;
+    width: 80px;
+    border-radius: 50px;
+    border: none;
+    background-color: orangered;
+    color: white;
+
+}
+
+ul {
+    padding-left: 30px;
+    margin-top: 20px;
+    list-style: none;
+    font-size: 13px;
+    position: relative;
+    left: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+li {
+    margin: 20px;
+}
+
+
+
+li::before {
+    position: absolute;
+    content: "";
+    background: url(./images/unchecked.png);
+    background-size: contain;
+    height: 15px;
+    width: 15px;
+    left: 0;
+}
+
+.checked {
+    text-decoration: line-through;
+
+}
+
+li::before {
+    position: absolute;
+    content: "";
+    background: url(./images/checked.png);
+    background-size: contain;
+}
+
+span.active {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+}
+
+span:hover {
+    background-color: gainsboro;
+    opacity: 0.5;
+    border-radius: 50px;
+
+}
